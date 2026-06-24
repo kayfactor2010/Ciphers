@@ -49,14 +49,10 @@ Key Characteristics:
 - Harder to break than simple substitution
 
 # Implementation Details
-
-- Language: Java 
-- Object-oriented design
+- Developed in Java
+- Uses object-oriented design
 - Input validation and case handling
 - Encryption and decryption functionality for each cipher
 
-# What This Project Demonstrates
-
-- Understanding of substitution-based encryption
-- Implementation of classical cryptographic algorithms
-- Structured object-oriented design
+# Author
+- Developed by Benjamin Kay as part of university coursework
